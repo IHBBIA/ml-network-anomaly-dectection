@@ -56,7 +56,7 @@ flowchart TD
 
 ### 1. Clone & Install Dependencies
 ```bash
-git clone https://github.com<YOUR-USERNAME>/ml-network-anomaly-detector.git
+git clone https://github.com/IHBBIA/ml-network-anomaly-detector.git
 cd ml-network-anomaly-detector
 python3 -m venv venv
 source venv/bin/activate
